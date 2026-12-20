@@ -1,46 +1,19 @@
-## 👋 About Me
+## Jakub Tokarczyk
 
-💻 **.NET Developer** focused on building clean, maintainable, and efficient applications.  
-🧠 Strong interest in **software architecture**, **desktop applications**, and **low-level system design**.  
-🚀 Always improving my skills and open to learning new technologies.
+```mermaid
+flowchart LR
+    A[Measure] --> B[Optimize]
+    B --> C[Keep it readable]
+    C -.-> A
+```
 
-- 🎯 Main stack: **C# / .NET**
-- 🛠️ Interested in: **Desktop apps, libraries, system-level tools**
-- 📚 Currently improving: **architecture, performance, clean code**
+Software developer drawn to the parts of a system most people never look at: hot paths, memory layout, the code that runs a million times a second. I care just as much about what comes after the speed-up: code that the next person can still read.
 
-## 🧰 Tech Stack
+The other half is architecture. Writing code keeps getting cheaper; knowing whether it is the right code does not. I like being the one who can look at a design and tell whether it will hold up in a year or just happens to pass today.
+### Building
 
-<p align="left">
-  <a href="https://go-skill-icons.vercel.app/">
-    <img
-      src="https://go-skill-icons.vercel.app/api/icons?i=cs,dotnet,git,websocket,rabbitmq,sqlserver"
-    />
-  </a>
-</p>
+**[MCDA Toolkit](https://github.com/SarcasticMoose/mcda-toolkit)**: a lightweight library for multi-criteria decision analysis. It helps rank alternatives when no single criterion decides the answer.
 
-### ⚙️ Tools & Concepts
-- .NET (Core / Framework)
-- Object-Oriented Programming (OOP)
-- SOLID principles
-- Design Patterns
+### Reach me
 
-## 📌 Featured Projects
-
-🔹 **[Mcda Toolkit #1](https://github.com/SarcasticMoose/mcda-toolkit)**  
-The MCDA Toolkit is a lightweight .NET tool designed for Multi-Criteria Decision Analysis (MCDA)
-
-## 🌐 Connect With Me
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/jakub-tokarczyk/" target="_blank">
-    <img src="https://go-skill-icons.vercel.app/api/icons?i=linkedin" />
-  </a>
-   <a href="mailto:jakub.tokarczyk00@outlook.com" target="_blank">
-    <img src="https://go-skill-icons.vercel.app/api/icons?i=outlook">
-  </a>
-</p>
-
-
-<p align="center">
-  <i>"Clean code is not written by accident."</i>
-</p>
+[LinkedIn](https://www.linkedin.com/in/jakub-tokarczyk/) · [Email](mailto:jakub.tokarczyk00@outlook.com)
