@@ -1,11 +1,6 @@
 ## Jakub Tokarczyk
 
-```mermaid
-flowchart LR
-    A[Measure] --> B[Optimize]
-    B --> C[Keep it readable]
-    C -.-> A
-```
+<img alt="Measure, optimize, keep it readable, repeat" src="./loop.svg">
 
 Software developer drawn to the parts of a system most people never look at: hot paths, memory layout, the code that runs a million times a second. I care just as much about what comes after the speed-up: code that the next person can still read.
 
