@@ -7,7 +7,8 @@ Software developer drawn to the parts of a system most people never look at: hot
 The other half is architecture. Writing code keeps getting cheaper; knowing whether it is the right code does not. I like being the one who can look at a design and tell whether it will hold up in a year or just happens to pass today.
 ### Building
 
-**[MCDA Toolkit](https://github.com/SarcasticMoose/mcda-toolkit)**: a lightweight library for multi-criteria decision analysis. It helps rank alternatives when no single criterion decides the answer.
+**[MCDA Toolkit](https://github.com/SarcasticMoose/mcda-toolkit)**: a library for multi-criteria decision analysis. It helps rank alternatives when no single criterion decides the answer.
+**[RResults](https://github.com/SarcasticMoose/RResults)**: Rust-like Result & Option pattern based on C# 15 Unions
 
 ### Reach me
 
