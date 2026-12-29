@@ -8,6 +8,7 @@ The other half is architecture. Writing code keeps getting cheaper; knowing whet
 ### Building
 
 **[MCDA Toolkit](https://github.com/SarcasticMoose/mcda-toolkit)**: a library for multi-criteria decision analysis. It helps rank alternatives when no single criterion decides the answer.
+
 **[RResults](https://github.com/SarcasticMoose/RResults)**: Rust-like Result & Option pattern based on C# 15 Unions
 
 ### Reach me
